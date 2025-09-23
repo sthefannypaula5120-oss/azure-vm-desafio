@@ -29,7 +29,10 @@ Este projeto tem como objetivo aplicar os conhecimentos adquiridos sobre computa
    - SLAs são importantes para garantir confiabilidade dos serviços
 
 ## Imagens
-As capturas de tela do processo estão disponíveis na pasta `/images`.
+<img width="1917" height="958" alt="Captura de tela 2025-09-23 130109" src="https://github.com/user-attachments/assets/22fb36e0-f6c0-450a-80aa-bd6154271d2c" />
+<img width="1917" height="958" alt="Captura de tela 2025-09-23 130144" src="https://github.com/user-attachments/assets/e11829ce-527e-4962-b12b-731f9ece7796" />
+<img width="1918" height="959" alt="Captura de tela 2025-09-23 130437" src="https://github.com/user-attachments/assets/17de57ab-7dbb-47cd-a663-d1b6f6599b06" />
+
 
 ## Referências
 - Documentação oficial do Azure
