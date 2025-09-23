@@ -1,4 +1,4 @@
-# azure-vm-desafio
+<img width="1917" height="958" alt="image" src="https://github.com/user-attachments/assets/e79dc35b-4024-4b91-a487-8d0de03f9519" /># azure-vm-desafio
 Projeto de criação de máquina virtual no Azure
 
 # Desafio DIO - Criação de Máquina Virtual no Azure
@@ -19,7 +19,7 @@ Este projeto tem como objetivo aplicar os conhecimentos adquiridos sobre computa
 
 2. Criação de uma máquina virtual fictícia no portal do Azure:
    - Sistema operacional: Windows Server 2022
-   - Região: Brasil Sul
+   - Região: Sul do Brasil 
    - Tamanho: Standard B2s (2 vCPU, 4 GB RAM)
    - Disco: SSD padrão
    - Grupo de recursos: desafio-dio
