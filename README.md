@@ -1,4 +1,3 @@
-<img width="1917" height="958" alt="image" src="https://github.com/user-attachments/assets/e79dc35b-4024-4b91-a487-8d0de03f9519" /># azure-vm-desafio
 Projeto de criação de máquina virtual no Azure
 
 # Desafio DIO - Criação de Máquina Virtual no Azure
